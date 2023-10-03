@@ -1,8 +1,8 @@
 # Histórias de usuário
-| Usuário       | História    |
-| :---          |     :---    |
-| user01        | git status      |
-| user02        | git diff        |
+| Usuário       | História     | Nota  |
+| :---          |     :---       |     :---    |
+| user01        | git status      | git status      |
+| user02        | git diff        | git status      |
 # Planejamento de Lançamento
 
 ## Controle das chaves
