@@ -4,4 +4,4 @@
 
 ## 1.2 Escopo
 
-## 1.3 Visão geral
+## 1.3 Visão geral do projeto
