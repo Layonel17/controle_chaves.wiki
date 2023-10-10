@@ -1,11 +1,10 @@
 # Histórias de usuário
 | Usuário       | História     | Nota  |
 | :---          |     :---       |     :---    |
-| Aluno         |       | git status      |
-| Professor     |        | git status      |
-| Coordenador   | Como coordenador, eu gostaria de permitir a posse de chave, e      | git status      |
-| Vigilante     |      | git status      |
-| Usuário/Geral | Como usuário, eu gostaria de saber onde está chave em tempo real, e espero poder localizar a chave. Como usuário, eu gostaria de receber uma confirmação da entrega da chave, e espero ser notificado| git status      |
+| Professor     | Como professor, eu gostaria de permitir a posse de chave a outra pessoa, e espero ser notificado quando ela for devolvida.        | git status      |
+| Coordenador   | Como coordenador, eu gostaria de autorizar a posse de chave, e espero ser notificado quando a chave for devolvida. | git status      |
+| Vigilante     | Como vigilante, eu gostaria de saber quando(data e hora) a chave foi devolvida, e espero receber uma notificação comprovando a devolução.| git status      |
+| Usuário/Geral | Como usuário, eu gostaria de saber onde está chave em tempo real, e espero poder localizar a chave. Como usuário, eu gostaria de receber uma confirmação da entrega da chave, e espero ser notificado. Como usuário, eu gostaria de passar a posse da chave, e espero | git status      |
 
 # Planejamento de Lançamento
 
