@@ -16,7 +16,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Vigilante |    o vigilante autorizara os pedidos de uso das chaves dos usuários assim como o coordenador  |
 |Professor     |O professor ira fazer o pedido de uso das chaves e também podera autorizae alunos apegarem chaves sobre responsabilidade do proprio      |
 |Aluno      |  o aluno poderá entrar nesse sistema e pedir alguma chave através de alguma permissão de um professor ou supervisão de um monitor  |
-|       |       |
+## 2.2 Descrição de casos de uso
+|Caso de uso        | Descrição       |
+|-----|-----|
+|   UC01-Registrar novas chaves  |     Registro de novas chaves ou até chaves reservas |
+|    UC02-Notificação de lembrete |Notificação mandada a um usúario que esta com a posse de uma chave quando o horário de devolução estiver próximo      |
+|   UC03-Notificação de confirmação     |     |
+|         |      |
+     
 ## classe
 
 
