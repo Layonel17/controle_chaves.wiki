@@ -22,8 +22,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |-----|-----|
 |   UC01-Registrar novas chaves  |     Registro de novas chaves ou até chaves reservas |
 |    UC02-Notificação de lembrete |Notificação mandada a um usúario que esta com a posse de uma chave quando o horário de devolução estiver próximo      |
-|   UC03-Notificação de confirmação     |     |
-|         |      |
+|   UC03-Notificação de confirmação     |  Notificação mandada a um usuario que fez solicitação   |
+|   UCO4-Registro de chave em uso      | Confirmação de uso de uma chave ou seja a confirmação de uso do usuario     |
  ## 3 Visão Lógica  
 ## 3.1 Classe
 
