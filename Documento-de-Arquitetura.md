@@ -1,7 +1,8 @@
 # 1 introdução
 ## 1.1 Finalidade
-Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do gerenciamento das chaves, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Projetos de Software, que possui como cliente principal a diretoria do Instituto Federal do Piauí.
+Este documento possui como finalidade trazer questões relacionadas à implementação arquitetural do projeto controle de chaves, idealizado na disciplina Análise e Projeto de Sistemas, que possui como cliente principal a direção da escola IFPI - Campus Angical.
 
+# ## 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
@@ -23,11 +24,16 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |    UC02-Notificação de lembrete |Notificação mandada a um usúario que esta com a posse de uma chave quando o horário de devolução estiver próximo      |
 |   UC03-Notificação de confirmação     |     |
 |         |      |
-     
-## classe
+ ## 3 Visão Lógica  
+## 3.1 Classe
 
 
 ![classenova drawio](https://github.com/Layonel17/controle_chaves/assets/144709027/509bd8e4-da5b-4352-92df-68395dcedcca)
 )
+
+## 3.2 Colaboração entre classes
+ O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+![printclasse](https://github.com/Layonel17/controle_chaves/assets/144709027/d176f351-cbfb-431e-90e9-4cbabc59cfa7)
 
 
