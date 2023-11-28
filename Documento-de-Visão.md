@@ -6,7 +6,7 @@ Este documento tem como objetivo definir e organizar as características sobre o
 
 ## 1.2 Escopo
 
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setoresvem escola.
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores da escola.
 
 A direção busca uma solução em software a forma manual de identificação da entrega e posse das chaves aos seus servidores e alunos.
 
